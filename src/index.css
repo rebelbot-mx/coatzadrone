@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+    --color-sitemark-50: #f8fafc;
+    --color-sitemark-100: #f1f5f9;
+    --color-sitemark-200: #e2e8f0;
+    --color-sitemark-300: #cbd5e1;
+    --color-sitemark-400: #94a3b8;
+    --color-sitemark-500: #64748b;
+    --color-sitemark-600: #475569;
+    --color-sitemark-700: #334155;
+    --color-sitemark-800: #1e293b;
+    --color-sitemark-900: #0f172a;
+    --color-blue-600: #2563eb;
+}
+
+@layer base {
+    body {
+        background-color: var(--color-sitemark-50);
+        color: var(--color-sitemark-800);
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+}
